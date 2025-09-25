@@ -2,11 +2,7 @@
 import { GoogleGenAI, Modality } from "@google/genai";
 import { GeminiRequest } from '../types';
 
-if (!process.env.API_KEY) {
-    throw new Error("API_KEY environment variable is not set");
-}
-
-const ai = new GoogleGenAI({ apiKey: process.env.API_KEY });
+const ai = new GoogleGenAI({ apiKey: "AIzaSyBLw7RbzlVYQyDEiTnCpv0lby878ds2nqY" });
 
 export async function generateThumbnail(params: GeminiRequest): Promise<string> {
     const { title, keyPoints, imageBase64, mimeType } = params;
