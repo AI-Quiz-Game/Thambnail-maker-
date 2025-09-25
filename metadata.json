@@ -1,0 +1,5 @@
+{
+  "name": "AI YouTube Thumbnail Maker",
+  "description": "An application that uses AI to generate compelling YouTube thumbnails. Users can upload a base image, provide a title and key points, and the AI will design a click-worthy thumbnail.",
+  "requestFramePermissions": []
+}
